@@ -1,16 +1,23 @@
-## Hi there 👋
+Hola, soy Facundo Angelini
 
-<!--
-**FacundoAngelini/FacundoAngelini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Técnico en Programación (UTN Mar del Plata). Lo que más me gusta es el backend con Java y Spring Boot. También desarrollo frontend con Angular y TypeScript.
 
-Here are some ideas to get you started:
+Proyecto destacado
+ArenaDesk
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sistema web para administrar un balneario: catálogo, reservas, pagos online y pedidos de comida. Lo hicimos entre dos personas como proyecto de la carrera.
+
+Mi parte incluye:
+
+La mayor parte de la API REST en Spring Boot, con JWT, permisos por rol y MySQL.
+La integración con Mercado Pago (con webhooks firmados), Cloudinary y el envío de mails.
+La mayor parte del frontend en Angular: catálogo, reservas, pagos, clientes, empleados y precios.
+Otro proyecto
+MiClubManager: gestión de un club deportivo en Java, por consola y con datos en JSON. Hecho en equipo de tres.
+Tecnologías
+Backend: Java, Spring Boot, Spring Security, Hibernate, MySQL
+Frontend: Angular, TypeScript, JavaScript, HTML, CSS
+Herramientas: Git, Docker, Postman, Jira
+Contacto
+
+Mar del Plata, Argentina · LinkedIn · facuangelinii@gmail.com
